@@ -50,4 +50,40 @@
   ::-webkit-scrollbar-thumb:hover {
     @apply bg-primary/50;
   }
+
+  .mask-fade-edges {
+    mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  }
+
+  [dir='rtl'] .animate-marquee {
+    animation-direction: reverse;
+  }
+
+  .pipeline-flow {
+    animation: pipelineFlow 1.5s linear infinite;
+  }
+
+  @keyframes pipelineFlow {
+    to {
+      stroke-dashoffset: -14;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .pipeline-flow {
+    animation: none;
+  }
 }

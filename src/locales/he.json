@@ -2,7 +2,9 @@
   "nav": {
     "home": "דף הבית",
     "about": "קצת עלי",
+    "ai": "AI ב-QA",
     "experience": "ניסיון מקצועי",
+    "education": "השכלה",
     "skills": "כישורים",
     "projects": "פרויקטים",
     "contact": "צור קשר"
@@ -10,82 +12,193 @@
   "hero": {
     "greeting": "היי, אני",
     "name": "חן בנואיש",
-    "title1": "מפתח אוטומציה",
-    "title2": "בדיקות ותשתיות",
-    "title3": "Tech Lead",
-    "subtitle": "מפתח אוטומציה שבונה תשתיות, לא רק טסטים. הופך את האוטומציה למוצר, לא לנטל.",
+    "title1": "Automation Engineer",
+    "title2": "מנהל טכני",
+    "title3": "AI in QA",
+    "subtitle": "מנהל טכני ומוביל תשתיות אוטומציה בבנק לאומי — בונה Frameworks, CI/CD pipelines ותהליכי QA מבוססי AI שמסקיילים ברמת הארגון.",
+    "aiKeywords": "AI Agents · Claude Code · Prompt Engineering · AI QA Factory · LLM Integration · Workflow Design · Skills · Cursor",
     "cta1": "הפרויקטים שלי",
     "cta2": "בואו נדבר",
-    "scroll": "גלילה"
+    "scroll": "גלילה",
+    "ciBadge": "main · passing · build #247"
   },
   "about": {
     "title": "קצת עלי",
-    "intro": " המפגש בין יציבות טכנולוגית ליעילות צוותית. אני מאמין שאוטומציה טובה היא לא רק קוד שרץ – היא תשתית שמאפשרת לאנשים לעבוד טוב יותר. כמי שמגיע מהשטח וצמח לתוך תפקידי הובלה, המטרה שלי היא לבנות מערכות שהן גם חזקות מבחינה הנדסית וגם נגישות לצוותים שמשתמשים בהן ביום-יום.",
-    "techLeadTitle": "מוביל טכנולוגי (Tech Lead)",
-    "techLeadIntro": "בתפקידי כ-Tech Lead בבנק לאומי, אני מוביל את האסטרטגיה הטכנולוגית של פרויקטי האוטומציה במערכות בנקאיות מורכבות. המיקוד שלי הוא בניהול הממשק שבין הטכנולוגיה לאנשים:",
-    "techLeadPoint1": "הנגשת עולם האוטומציה: הפיכת עולם ה-Cucumber והבדיקות המורכבות לכלי עבודה זמין וידידותי עבור בודקים ללא רקע טכני, מתוך הבנה ששיתוף פעולה הוא המפתח לאיכות.",
-    "techLeadPoint2": "ייעול תהליכי פיתוח: יצירת סינרגיה בין מפתחים לבודקים, כדי לוודא שהאוטומציה משרתת את המוצר, מאיצה את זמני ה-Delivery ושומרת על אמינות גבוהה לאורך זמן.",
-    "engineeringTitle": "ארכיטקטורה ותשתית (Engineering)",
-    "engineeringIntro": "הגישה שלי היא \"Infrastructure First\". אני מקדיש מחשבה עמוקה לתכנון לטווח ארוך, כי השקעה נכונה בבסיס היא זו שמונעת תקלות בעתיד:",
-    "engineeringPoint1": "Clean Code & OOP: פיתוח תשתיות מבוססות OOP נקי, ארכיטקטורת BaseTest יציבה וניהול חכם של משאבים (Timeouts), כדי ליצור קוד קריא שקל לתחזק ולהרחיב.",
-    "engineeringPoint2": "חלוץ טכנולוגי: אני תמיד בחיפוש אחר הצעד הבא – מהטמעת כלי AI ו-Playwright ועד לאימות ויזואלי מבוסס Computer Vision ואוטומציה מתקדמת ב-React Native.",
-    "quote": "אני לא רק בונה אוטומציה להיום; אני מתכנן איך היא תיראה, תצמח ותישאר רלוונטית גם בעוד שנתיים מהיום.",
-    "highlight1": "מפתח תשתיות אוטומציה",
-    "highlight2": "מאמין ב-Infrastructure First",
-    "highlight3": "חלוץ טכנולוגי"
+    "intro": "אני מהנדס אוטומציה עם אוריינטציה חזקה לפיתוח תוכנה — לא \"רק\" QA Automation Developer. אני נמצא בנקודה שבין פיתוח, תשתיות אוטומציה, איכות תוכנה והובלה טכנולוגית. בבנק לאומי אני מכהן כמנהל טכני, ומוביל את תשתיות האוטומציה בבנק תוך קידום תהליכים רוחביים. הערך שלי אינו רק בכתיבת בדיקות — אלא בזיהוי צווארי בקבוק, תכנון פתרונות ארוכי טווח, והובלת אימוץ טכנולוגיות ותהליכים חדשים.",
+    "whatIDoTitle": "במה אני עוסק ביום-יום",
+    "whatIDoPoint1": "פיתוח אוטומציה: בדיקות Mobile & API, תשתיות אוטומציה, Frameworks פנימיים וכלי עזר — לא רק כותב טסטים, אלא בונה Framework שמאפשר לאחרים לעבוד עליו.",
+    "whatIDoPoint2": "הובלה טכנית: תכנון ארכיטקטורה, הגדרת סטנדרטים, חשיבה על סקיילביליות, אוטומציה של תהליכים והקטנת עבודה ידנית — רוב השאלות שלי ברמת Design, לא \"איך כותבים פונקציה.\"",
+    "whatIDoPoint3": "AI בארגון: הכנסת AI לכל עולם ה-QA — יצירת Test Cases באמצעות AI, Workflow מסודר, Agents, Skills, Claude Code, Prompt Engineering, ו-AI QA Factory ארגוני.",
+    "focusTitle": "בעיות שאני אוהב לפתור",
+    "focusAreas": "Architecture · Design · Infrastructure · Performance · Scalability · Automation · Reusability · Standardization · AI Integration",
+    "quote": "מהנדס אוטומציה עם חשיבה מערכתית — מחבר בין פיתוח, QA ו-AI כדי לבנות תשתיות ותהליכים שמאפשרים לארגון לעבוד בצורה חכמה, עקבית ויעילה יותר.",
+    "highlight1": "System Thinker",
+    "highlight2": "Framework Builder",
+    "highlight3": "AI Innovator"
+  },
+  "ai": {
+    "title": "AI ב-QA",
+    "subtitle": "הכנסת AI לכל עולם ה-QA — לא כלי אישי, אלא תהליך ארגוני שמשרת עשרות בודקים.",
+    "terminalLabel": "GherkinMate Agent",
+    "terminalHeader": "session: בודק ידני → gherkin → תשתית אוטומציה",
+    "terminalUserLabel": "בודק/ת ידני/ת",
+    "terminalAgentLabel": "GherkinMate Agent",
+    "terminalThinking": "⟳ ממיר שפה חופשית ל-Gherkin ומקשר ל-Framework...",
+    "scene1User": "אני צריך בדיקה במובייל — לקוח חדש מתחבר עם ת.ז. תקינה וקוד חד-פעמי",
+    "scene1Gherkin": "Feature: Mobile login\n  Scenario: New customer OTP login\n    Given the app is on the login screen\n    When the user enters a valid ID and OTP\n    Then the home screen is displayed",
+    "scene1Done": "✓ התרחיש סונכרן לתשתית האוטומציה — בלי לכתוב קוד",
+    "scene2User": "לבדוק שהעברת כסף בין חשבונות נכשלת כשאין מספיק יתרה",
+    "scene2Gherkin": "Feature: Account transfer\n  Scenario: Reject transfer with insufficient funds\n    Given the user has two accounts\n    And the source account balance is lower than the transfer amount\n    When the user submits the transfer\n    Then an insufficient funds error is shown",
+    "scene2Done": "✓ תרחיש Gherkin מוכן לצוות האוטומציה",
+    "scene3User": "לוודא שה-API מחזיר 401 כשטוקן ההתחברות פג תוקף",
+    "scene3Gherkin": "Feature: API authentication\n  Scenario: Expired token rejected\n    Given a request with an expired bearer token\n    When the API endpoint is called\n    Then the response status should be 401",
+    "scene3Done": "✓ תסריט בדיקת Server מקושר ל-API framework הקיים",
+    "initiatives": {
+      "factory": {
+        "title": "AI QA Factory",
+        "description": "בניית AI QA Factory ארגוני — מתודולוגיה, Workflow ו-Stack כלים אחידים שמאפשרים יצירת בדיקות ואוטומציה מבוססי AI בקנה מידה."
+      },
+      "agents": {
+        "title": "AI Agents & Skills",
+        "description": "תכנון AI Agents עם Skills מובנים, Triggers ופורמט פלט קבוע — Workflows של AI עקביים וחוזרים ברחבי הארגון."
+      },
+      "workflow": {
+        "title": "Unified Workflow",
+        "description": "יצירת Workflow AI סטנדרטי לכל הארגון — מ-Prompt Engineering best practices ועד LLM integration patterns ו-quality gates."
+      },
+      "tools": {
+        "title": "AI-Powered Tools",
+        "description": "פיתוח כלים פנימיים כמו GherkinMate עם Cursor — מ-Backend ועד Frontend — שהופכים בודקים ידניים לשותפים פעילים בתהליך האוטומציה."
+      }
+    }
+  },
+  "pipeline": {
+    "title": "תהליך אוטומציית הבדיקות",
+    "subtitle": "מבודק ידני ועד תובנות AI — הסיפור המלא",
+    "badgeAi": "AI",
+    "zoneAgents": "סוכני AI",
+    "zoneExecution": "CI/CD והרצה",
+    "zoneIntelligence": "אינטליגנציה",
+    "manual": "בודק ידני",
+    "manualDesc": "תרחישים בשפה טבעית",
+    "jiraAgent": "Agent → Jira",
+    "jiraAgentDesc": "תסריטי בדיקה ידניים ל-Jira",
+    "cucumberAgent": "Agent → Gherkin",
+    "cucumberAgentDesc": "Jira ל-Cucumber features",
+    "deploy": "דיפלוי לקוד",
+    "deployDesc": "Feature files ב-repo",
+    "ado": "Azure DevOps",
+    "adoDesc": "CI/CD pipeline",
+    "mobileApi": "Mobile & API",
+    "mobileApiDesc": "הרצת בדיקות",
+    "reportPortal": "ReportPortal",
+    "reportPortalDesc": "דוחות ודשבורדים",
+    "aiLogs": "ניתוח לוגים AI",
+    "aiLogsDesc": "אבחון כשלים חכם"
   },
   "experience": {
     "title": "ניסיון מקצועי",
     "current": "כיום",
     "leumi": {
-      "title": "Automation & Infrastructure Developer & Tech Lead",
+      "title": "מנהל טכני",
       "company": "בנק לאומי",
-      "period": "2023 – היום",
-      "description1": "הובלת פיתוח תשתיות אוטומציה למערכות בנקאיות קריטיות, וניהול תחום הבדיקות מקצה לקצה – ידני ואוטומטי. במסגרת התפקיד אני מוביל טרנספורמציה ארגונית בתחום ה-QA, עם חיבור הדוק בין בדיקות, פיתוח ותשתיות.",
-      "description2": "הקמתי והובלתי תשתיות אוטומציה מבוססות Java, Appium, Selenium, JUnit ו-Cucumber, תוך יישום עקרונות Design-First, OOP נקי וארכיטקטורה סקיילבילית וברת-תחזוקה. הובלתי שילוב של בודקים ידניים בעולמות האוטומציה באמצעות Cucumber ו-Gherkin, ואפשרתי לצוותים ללא רקע תכנותי לתרום בפועל לתסריטי בדיקה אוטומטיים.",
-      "description3": "עבדתי בשיתוף פעולה הדוק עם צוותי הפיתוח, הובלתי תהליכי שיפור איכות, העברתי הרצאות והכשרות מקצועיות, והטמעתי סטנדרטים מתקדמים לפיתוח תשתיות בדיקה. העבודה מתבצעת על מערכות בעלות חשיבות עסקית גבוהה, תוך דגש על אמינות, יציבות, תחזוקה ארוכת טווח וסקייל.",
+      "period": "דצמ׳ 2023 – היום",
+      "description1": "הובלת תשתיות האוטומציה בבנק לאומי — תכנון ארכיטקטורה, הגדרת סטנדרטים, Frameworks פנימיים וכלים שמאפשרים לצוותים לבנות ולתחזק אוטומציה בקנה מידה.",
+      "description2": "Client-side: פיתוח ותחזוקה של בדיקות אוטומטיות ב-Java לאפליקציות מובייל Android ו-iPhone, תוך שימוש במכשירים וירטואליים (Perfecto Labs) ומכשירים אמיתיים — כולל רגרסיה, Sanity, E2E ובדיקות ביצועים.",
+      "description3": "Server-side: פיתוח בדיקות API אוטומטיות לאימות צד השרת. פיתוח ותחזוקה של תשתית הפרויקט. יצירה, תחזוקה והפעלת pipelines ב-Azure DevOps, ויצירת דוחות יומיים באמצעות Xray & ExtentReport.",
+      "description4": "שיתוף פעולה צמוד עם צוותים רב-תחומיים לשילוב אוטומציה במחזור חיי פיתוח התוכנה. קידום AI ב-QA — יצירת Test Cases, Agents, Skills, Claude Code ו-AI QA Factory ארגוני. עבודה עם Jira, TFS, Git, Bitbucket, DB2, Azure DevOps, Jenkins ו-UiPath.",
       "technologiesLabel": "טכנולוגיות וסביבות עבודה:",
-      "technologies": "Java · Appium · Selenium · JUnit · Cucumber · Maven · Jenkins · Perfecto · Mobile (Android & iOS) · REST APIs · Test Infrastructure · OOP · Design Patterns"
+      "technologies": "Java · TypeScript · Appium · WebdriverIO · Cucumber · JUnit 5 · Maven · Rest Assured · Perfecto · Android · iOS · REST APIs · Azure DevOps · Xray · ExtentReport · ReportPortal · Jenkins · Jira · TFS · Git · Bitbucket · DB2 · MongoDB · UiPath · Claude Code · Cursor · AI Agents"
     },
     "intelLead": {
-      "title": "Validation & Automation Team Lead",
+      "title": "Validation & Automation Development Team Leader",
       "company": "Intel Corporation",
-      "period": "2022 – 2023",
-      "description1": "הובלת צוות ולידציה ואוטומציה בפרויקטים קריטיים לאימות כרטיסי רשת של Intel (E810 & NICs) בשלבי Post-PRQ, תוך אחריות מלאה על איכות, עמידה ביעדים ותהליכי עבודה.",
-      "description2": "ניהול ותיאום משימות בסביבת Agile בהתאם למתודולוגיית SAFe, כולל חלוקת עבודה, תיעדוף משימות ומעקב אחר ביצוע. הובלת תהליכי גיוס, ראיונות והכשרה של עובדים חדשים, ובניית צוות מקצועי ועצמאי.",
-      "description3": "שילוב הובלה טכנולוגית עם ניהול אנשים, עבודה צמודה מול צוותי פיתוח וארכיטקטורה, והבטחת תהליכי ולידציה יציבים, אמינים וברי-סקייל בסביבות מורכבות.",
+      "companySub": "דרך Ness Technologies",
+      "period": "ינו׳ 2022 – דצמ׳ 2023",
+      "description1": "Link Management Team leader: תיאום ביצוע משימות Agile וחלוקה בהתאם למתודולוגיית SAFe.",
+      "description2": "הובלת גיוס, ראיונות והכשרה של עובדים חדשים.",
+      "description3": "ניהול ולידציה ואוטומציה של כרטיסי רשת Intel (E810 & NICs) בשלבי Post-PRQ, בשיתוף פעולה עם צוותי פיתוח וארכיטקטורה.",
       "technologiesLabel": "מתודולוגיות וטכנולוגיות מרכזיות:",
-      "technologies": "Agile · SAFe · Team Leadership · Validation & Automation · Networking · E810 · NICs · Post-PRQ"
+      "technologies": "Agile · SAFe · Team Leadership · Validation & Automation · Python · Bash · Networking · E810 · NICs · Post-PRQ · Azure DevOps"
     },
     "intelDev": {
       "title": "Validation & Automation Developer",
       "company": "Intel Corporation",
-      "period": "2021 – 2022",
-      "description1": "בדיקה ואימות של כרטיסי רשת (E810 & NICs) בשלבי Post-PRQ, תוך עבודה צמודה למסמכי ארכיטקטורה ודרישות שינוי עיצוביות (DCR). הובלת כתיבה והרצה של Test Plans מקצה לקצה, עם דגש על כיסוי, יציבות ואמינות.",
-      "description2": "פיתוח ותחזוקה של בדיקות רגרסיה ב־Python ו־Bash, המשולבות ב־Azure DevOps Pipelines, כולל אוטומציה מלאה של תהליכי בדיקה. תכנון והקמה של מערכות בדיקה E2E על גבי Linux ו־Windows, כולל בדיקות API ב־Python.",
-      "description3": "עבודה עם כלי ורידציית רשת מתקדמים כגון IXIA (IxNetwork / IxExplorer) לצורך סימולציית תעבורה, ניתוח ביצועים והבטחת תהליכי ולידציה אמינים בסביבות מורכבות.",
+      "companySub": "דרך Ness Technologies",
+      "period": "ספט׳ 2021 – ינו׳ 2022",
+      "description1": "בדיקה ואימות של כרטיסי רשת Intel (E810) & NICs בשלב post-PRQ. הרצת תוכניות בדיקה על בסיס Design Change Requests ותיעוד System Architect.",
+      "description2": "פיתוח ותחזוקה של בדיקות רגרסיה ב-Python & Bash scripts המשולבות ב-Azure DevOps pipelines. תכנון מערכות בדיקה E2E מורכבות על Linux ו-Windows, כולל בדיקות API ב-Python.",
+      "description3": "עבודה עם IXIA (IxNetwork/IxExplorer) להבטחת תהליך ולידציה אמין.",
       "technologiesLabel": "טכנולוגיות וסביבות עבודה:",
       "technologies": "Python · Bash · Azure DevOps · Linux · Windows · API Testing · IXIA (IxNetwork, IxExplorer) · Networking · Test Plans · E2E Validation"
+    },
+    "taldor": {
+      "title": "Technical Support Team Lead (Cloud)",
+      "company": "Taldor",
+      "period": "ינו׳ 2019 – ינו׳ 2022",
+      "description1": "Support group team leader: ניהול cloud computing (PaaS / IaaS), ניהול מדיניות עם AirWatch / AD / McAfee, וניהול הרשאות משתמשים עם Active Directory.",
+      "description2": "ניהול תמיכה למשתמשי קצה עם CyberArk ותוכנות פנימיות בנקאיות. ניהול משימות עם Azure ו-Jira.",
+      "description3": "הכשרת עובדים חדשים ופיתוח מדריכים אינטראקטיביים (קבצי FAQ) לפתרון בעיות עצמאי.",
+      "technologiesLabel": "טכנולוגיות וסביבות עבודה:",
+      "technologies": "Azure · Active Directory · AirWatch · CyberArk · Jira · Cloud Computing · PaaS · IaaS · Policy Management"
+    },
+    "brinks": {
+      "title": "System Implementor / Field Technician",
+      "company": "Brinks Israel",
+      "period": "ינו׳ 2016 – ינו׳ 2019",
+      "description1": "פתרון בעיות חומרה ותוכנה במכונות ATM בשטח, תל אביב.",
+      "description2": "ביצוע הטמעות ויישום מערכות במשרדי בנקים לעובדים ולהנהלה בכירה.",
+      "description3": "",
+      "technologiesLabel": "תחומי התמחות:",
+      "technologies": "Hardware Troubleshooting · Software Support · ATM Systems · Field Operations · System Implementation"
+    }
+  },
+  "education": {
+    "title": "השכלה",
+    "elevation": {
+      "degree": "Automation Engineer Technology",
+      "school": "Elevation",
+      "period": "2021 · תל אביב",
+      "description": "BootCamp אינטנסיבי של 3 חודשים (480 שעות): אוטומציה ב-Python & Java. אוטומציית בדיקות על Web (Selenium), API, Mobile (Appium), Desktop (WinAppDriver) ו-Electron. CI/CD עם Jenkins. האקathon: בניית תשתית אוטומציה חכמה רב-פלטפורמית עם DDT, BDD, KDT, DB Integration ו-Page Objects."
+    },
+    "itsafe": {
+      "degree": "Cyber Security / PT / Web & Mobile",
+      "school": "ITSafe Cyber College",
+      "period": "2020",
+      "description": "CCNA, Python ו-Linux — הכשרה בסיסית באבטחת רשתות ובדיקות חדירה."
+    },
+    "ort": {
+      "degree": "Practical Engineer, Computer Software Engineering",
+      "school": "ORT Colleges",
+      "period": "2015 – 2017",
+      "description": "תוכנית הנדסאות מעשית בתוכנה — שנתיים."
     }
   },
   "skills": {
     "title": "כישורים וטכנולוגיות",
-    "description": "מאוטומציה למובייל ועד ל-Backend APIs, מ-DevOps Pipelines ועד לכלי AI חדשניים – בניית תשתיות אוטומציה מקיפות.",
+    "description": "מ-Workflows של AI-driven QA ועד אוטומציית מובייל, בדיקות API ו-CI/CD pipelines — בניית תשתיות אוטומציה מקיפות וברות-סקייל.",
     "toolsStrip": "כלים ופלטפורמות שאני עובד איתם",
+    "ai": "AI & LLM",
     "languages": "שפות תכנות",
     "mobile": "אוטומציה למובייל",
-    "web": "אוטומציה לווב",
-    "bdd": "BDD ושיתוף פעולה",
-    "backend": "בדיקות Backend ו-API",
-    "devops": "DevOps ותשתיות",
-    "emerging": "תחומי עניין חדשים"
+    "automation": "אוטומציית בדיקות",
+    "devops": "DevOps & CI/CD",
+    "management": "ניהול ודיווח",
+    "emerging": "ארכיטקטורה ו-Design"
   },
   "projects": {
     "title": "פרויקטים נבחרים",
+    "aiQaFactory": {
+      "title": "AI QA Factory",
+      "description": "יוזמה ארגונית להטמעת AI בכל תחום ה-QA. כוללת מתודולוגיה אחידה ליצירת Test Cases מבוססי AI, Prompt Engineering סטנדרטי, AI Agents עם Skills, Workflow Design ו-LLM Integration — נבנה לשרת עשרות בודקים, לא רק מפתח אחד.",
+      "tech": "Claude Code, Cursor, AI Agents, Skills, Prompt Engineering, Workflow Design, LLM Integration",
+      "year": "2025",
+      "badge": "AI"
+    },
     "gherkinMate": {
       "title": "GherkinMate",
-      "description": "מערכת Web חדשנית שנועדה להנגיש את עולם האוטומציה לבודקים ידניים ולצמצם את הפער הטכנולוגי בצוות. המערכת מאפשרת כתיבת תרחישי Cucumber ללא צורך ברקע תכנותי, תוך ממשק ישיר לתשתיות האוטומציה הקיימות. המערכת מתאפיינת ב-UX נגיש הכולל \"מדריך ידידותי\" , מתוך תפיסה שאוטומציה היא כלי מעצים לשיתוף פעולה ולא מחסום טכנולוגי. הפרויקט הוביל לקיצור זמני הפיתוח של תסריטי בדיקה ולהגברת המעורבות של כלל חברי הצוות בתהליך ה-QA.",
-      "tech": "Web Development, Cucumber, BDD Framework",
+      "description": "מערכת Web מבוססת AI שנבנתה עם Cursor — מ-Backend ועד Frontend — להנגשת האוטומציה לבודקים ידניים. מאפשרת כתיבת תרחישי Cucumber ללא רקע תכנותי, עם ממשק ישיר לתשתיות האוטומציה. הפכה בודקים ידניים לשותפים פעילים בתהליך האוטומציה.",
+      "tech": "Cursor, TypeScript, Cucumber, BDD, AI-Assisted Development",
       "year": "2025",
       "link": "קראו את המאמר שלי על GherkinMate"
     },
@@ -108,13 +221,94 @@
     },
     "loading": "טוען פרויקטים..."
   },
+  "metrics": {
+    "years": "שנות אוטומציה",
+    "organizations": "ארגונים",
+    "frameworks": "Frameworks רב-פלטפורמיים",
+    "aiFactory": "AI QA Factory",
+    "aiFactoryLabel": "יוזמה ארגונית AI"
+  },
+  "recruiterBar": {
+    "cv": "קו\"ח",
+    "whatsapp": "WhatsApp",
+    "linkedin": "LinkedIn"
+  },
+  "commandPalette": {
+    "title": "Command Palette",
+    "open": "פתיחת command palette",
+    "shortcut": "פקודות",
+    "placeholder": "חיפוש פקודות...",
+    "noResults": "לא נמצאו פקודות",
+    "action": "פעולה",
+    "downloadCv": "הורדת קורות חיים",
+    "whatsapp": "יצירת קשר ב-WhatsApp",
+    "switchLang": "החלפת שפה (EN / HE)"
+  },
+  "dayInLife": {
+    "label": "יום בחיי",
+    "title": "איך אני עובד",
+    "prev": "הקודם",
+    "next": "הבא",
+    "stepOf": "{{current}} / {{total}}",
+    "morning": {
+      "time": "בוקר",
+      "title": "הרצת Mobile Tests",
+      "description": "סקירת סuites של Appium, ניתוח כשלים, ווידוא כיסוי Mobile ב-Android ו-iOS."
+    },
+    "noon": {
+      "time": "צהריים",
+      "title": "CI/CD Pipeline",
+      "description": "Azure DevOps pipelines — triggers, הרצות מקבילות, retries, ושמירה על factory ירוק."
+    },
+    "afternoon": {
+      "time": "אחר הצהריים",
+      "title": "AI Agent & Gherkin",
+      "description": "GherkinMate — הפיכת תרחישים ידניים ל-Cucumber features עם AI agents ו-Skills."
+    }
+  },
+  "playground": {
+    "title": "נסו GherkinMate — Demo",
+    "demoBadge": "סימולציית demo",
+    "inputLabel": "התרחיש שלכם",
+    "placeholder": "לדוגמה: משתמש מעביר 100 ש\"ח למוטב...",
+    "generate": "Generate Gherkin",
+    "outputLabel": "פלט Gherkin",
+    "outputEmpty": "כאן יופיע Cucumber feature שנוצר..."
+  },
+  "beforeAfter": {
+    "title": "Manual QA → AI-Assisted Workflow",
+    "beforeLabel": "לפני",
+    "afterLabel": "אחרי · AI QA Factory",
+    "before1": "תסריטי בדיקה ידניים ב-Excel ומסמכים",
+    "before2": "העתקה ידנית ל-Jira",
+    "before3": "כתיבת Cucumber ידנית על ידי מפתחים",
+    "before4": "שעות של triage על לוגי כשלים",
+    "after1": "Agent יוצר תסריטי Jira משפה טבעית",
+    "after2": "Agent ממיר Jira → Cucumber features",
+    "after3": "Deploy אוטומטי ל-repo + CI/CD",
+    "after4": "ניתוח לוגים AI ואבחון כשלים חכם"
+  },
+  "constellation": {
+    "subtitle": "AI במרכז — מקיף את ה-stack שאני עובד איתו יום-יום"
+  },
+  "terminal": {
+    "label": "terminal",
+    "hint": "הקלידו \"help\" לרשימת פקודות",
+    "inputLabel": "קלט פקודת terminal",
+    "help": "פקודות זמינות:\n  help    — הצגת הודעה זו\n  cv      — הורדת קורות חיים\n  contact — גלילה לצור קשר\n  about   — גלילה לקצת עלי\n  clear   — ניקוי terminal",
+    "cv": "פותח הורדת קורות חיים...",
+    "contact": "גולל לסקשן צור קשר...",
+    "about": "גולל לסקשן קצת עלי...",
+    "unknown": "פקודה לא נמצאה: {{cmd}}. הקלידו \"help\" לאפשרויות."
+  },
   "contact": {
     "title": "בואו נדבר",
-    "subtitle": "אני תמיד פתוח לשיחות על הזדמנויות חדשות, פרויקטים חדשניים, או סתם לחיבור עם קולגות מהתחום.",
+    "subtitle": "פתוח לשיחות על תשתיות אוטומציה, AI ב-QA, הובלה טכנולוגית, או פרויקטים חדשניים.",
     "message": "אשמח שנתחבר ונבדוק איך אפשר לשתף פעולה!",
     "linkedin": "LinkedIn",
     "github": "GitHub",
     "email": "אימייל",
+    "whatsapp": "WhatsApp",
     "downloadResume": "הורדת קורות חיים"
   },
   "footer": {
