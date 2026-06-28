@@ -1,8 +1,8 @@
 import { useState, useEffect } from 'react';
 import { useTranslation } from 'react-i18next';
 import { motion } from 'framer-motion';
-import { ExternalLink, Github, Code2 } from 'lucide-react';
-
+import { ExternalLink, Github, Code2, Sparkles } from 'lucide-react';
+import TiltCard from './TiltCard';
 interface GitHubRepo {
   name: string;
   description: string;
@@ -15,7 +15,6 @@ interface GitHubRepo {
 const GITHUB_REPOS_WHITELIST = [
   'Java_Multi_Platform_Automation_Testing_Project',
   'Python_Multi_Platform_Automation_Testing_Project',
-  'BlockChainTransactionAnalyzer',
 ];
 
 const Projects = () => {
@@ -56,7 +55,41 @@ const Projects = () => {
         </motion.h2>
 
         <div className="max-w-6xl mx-auto space-y-8">
+          {/* Featured: AI QA Factory */}
+          <TiltCard>
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+            className="bg-dark-card border-2 border-ai/50 rounded-lg p-8 hover:border-ai hover:shadow-[0_0_30px_rgba(168,85,247,0.25)] transition-all overflow-hidden relative"
+          >
+            <div className="absolute top-0 right-0 w-64 h-64 bg-ai/5 rounded-full blur-3xl pointer-events-none rtl:right-auto rtl:left-0" />
+            <div className="relative">
+              <div className="flex items-start justify-between mb-4">
+                <div>
+                  <h3 className="text-2xl font-bold text-dark-text mb-2">
+                    {t('projects.aiQaFactory.title')}
+                  </h3>
+                  <div className="flex items-center gap-2">
+                    <span className="text-ai-light text-sm font-mono">{t('projects.aiQaFactory.year')}</span>
+                    <span className="text-ai-light text-xs font-mono px-1.5 py-0.5 rounded bg-ai/20 border border-ai/40">
+                      {t('projects.aiQaFactory.badge')}
+                    </span>
+                  </div>
+                </div>
+                <Sparkles className="text-ai" size={32} />
+              </div>
+              <p className="text-dark-muted mb-4 leading-relaxed">
+                {t('projects.aiQaFactory.description')}
+              </p>
+              <span className="text-xs text-dark-muted">{t('projects.aiQaFactory.tech')}</span>
+            </div>
+          </motion.div>
+          </TiltCard>
+
           {/* Featured: GherkinMate */}
+          <TiltCard>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -73,6 +106,7 @@ const Projects = () => {
                     </h3>
                     <div className="flex items-center gap-2">
                       <span className="text-primary text-sm font-mono">{t('projects.gherkinMate.year')}</span>
+                      <span className="text-ai-light text-xs font-mono px-1.5 py-0.5 rounded bg-ai/20 border border-ai/40">AI</span>
                       <span className="text-primary text-xs font-mono px-1.5 py-0.5 rounded bg-primary/20 border border-primary/40" title="TypeScript">TS</span>
                     </div>
                   </div>
@@ -104,8 +138,10 @@ const Projects = () => {
               </div>
             </div>
           </motion.div>
+          </TiltCard>
 
           {/* GitHub Projects */}
+          <TiltCard>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -138,7 +174,6 @@ const Projects = () => {
                     const order: Record<string, number> = {
                       Java_Multi_Platform_Automation_Testing_Project: 0,
                       Python_Multi_Platform_Automation_Testing_Project: 1,
-                      BlockChainTransactionAnalyzer: 2,
                     };
                     return (order[a.name] ?? 3) - (order[b.name] ?? 3);
                   })
@@ -198,6 +233,7 @@ const Projects = () => {
               </div>
             )}
           </motion.div>
+          </TiltCard>
         </div>
       </div>
     </section>

@@ -2,7 +2,9 @@
   "nav": {
     "home": "Home",
     "about": "About",
+    "ai": "AI in QA",
     "experience": "Experience",
+    "education": "Education",
     "skills": "Skills",
     "projects": "Projects",
     "contact": "Contact"
@@ -10,82 +12,193 @@
   "hero": {
     "greeting": "Hi, I'm",
     "name": "Hen Benoish",
-    "title1": "Automation Developer",
-    "title2": "Tests & Infrastructure",
-    "title3": "Tech Lead",
-    "subtitle": "Automation Developer who builds infrastructure, not just tests. Turning automation into a product, not a burden.",
+    "title1": "Automation Engineer",
+    "title2": "Technical Manager",
+    "title3": "AI in QA",
+    "subtitle": "Technical Manager leading automation infrastructure at Bank Leumi — building frameworks, CI/CD pipelines, and AI-driven QA processes that scale across the organization.",
+    "aiKeywords": "AI Agents · Claude Code · Prompt Engineering · AI QA Factory · LLM Integration · Workflow Design · Skills · Cursor",
     "cta1": "View My Work",
     "cta2": "Get In Touch",
-    "scroll": "Scroll"
+    "scroll": "Scroll",
+    "ciBadge": "main · passing · build #247"
   },
   "about": {
     "title": "About Me",
-    "intro": "Automation Engineering: Where technological stability meets team efficiency. I believe that good automation isn't just code that runs - it's infrastructure that enables people to work better. Coming from the trenches and growing into leadership roles, my goal is to build systems that are both engineering-strong and accessible to the teams who use them every day.",
-    "techLeadTitle": "Tech Lead",
-    "techLeadIntro": "As a Tech Lead at Bank Leumi, I lead the technology strategy for automation projects in complex banking systems. My focus is on managing the interface between technology and people:",
-    "techLeadPoint1": "Making automation accessible: Turning Cucumber and complex testing into a friendly, approachable tool for testers without a technical background - because I believe collaboration is the key to quality.",
-    "techLeadPoint2": "Streamlining development: Creating synergy between developers and testers so that automation serves the product, speeds up delivery, and maintains high reliability over time.",
-    "engineeringTitle": "Architecture & Infrastructure (Engineering)",
-    "engineeringIntro": "My approach is \"Infrastructure First\". I invest in long-term thinking and design, because the right investment in the foundation is what prevents failures down the road:",
-    "engineeringPoint1": "Clean Code & OOP: Building infrastructure on clean OOP, stable BaseTest architecture, and smart resource management (timeouts), to create readable code that's easy to maintain and extend.",
-    "engineeringPoint2": "Technology pioneer: I'm always looking for the next step - from adopting AI tools and Playwright to computer-vision-based visual validation and advanced React Native automation.",
-    "quote": "I don't just build automation for today; I plan how it will look, grow, and stay relevant two years from now.",
-    "highlight1": "Automation Infrastructure Developer",
-    "highlight2": "Infrastructure First believer",
-    "highlight3": "Technology pioneer"
+    "intro": "I'm an automation engineer with a strong orientation toward software development — not just a QA Automation Developer. I sit at the intersection of development, automation infrastructure, software quality, and technical leadership. At Bank Leumi I serve as Technical Manager, leading automation infrastructure and driving cross-organizational processes. My value isn't only writing automated tests — it's identifying bottlenecks, designing long-term solutions, and leading adoption of new technologies and processes.",
+    "whatIDoTitle": "What I Do Day-to-Day",
+    "whatIDoPoint1": "Automation Development: Mobile & API tests, automation infrastructure, internal frameworks, and tooling for developers and testers — I don't just write tests, I build frameworks others can work on.",
+    "whatIDoPoint2": "Technical Leadership: Architecture planning, standards definition, scalability thinking, process automation, and reducing manual work — most of my questions are at Design level, not \"how to write a function.\"",
+    "whatIDoPoint3": "AI in the Organization: Driving AI adoption across the entire QA domain — AI-powered test case generation, unified workflows, Agents, Skills, Claude Code, Prompt Engineering, and an organizational AI QA Factory.",
+    "focusTitle": "Problems I Love Solving",
+    "focusAreas": "Architecture · Design · Infrastructure · Performance · Scalability · Automation · Reusability · Standardization · AI Integration",
+    "quote": "An automation engineer with systems thinking — connecting development, QA, and AI to build infrastructures and processes that let the organization work smarter, more consistently, and more efficiently.",
+    "highlight1": "System Thinker",
+    "highlight2": "Framework Builder",
+    "highlight3": "AI Innovator"
+  },
+  "ai": {
+    "title": "AI in QA",
+    "subtitle": "Bringing AI into every corner of the QA world — not a personal tool, but an organizational process that serves dozens of testers.",
+    "terminalLabel": "GherkinMate Agent",
+    "terminalHeader": "session: manual-tester → gherkin → automation framework",
+    "terminalUserLabel": "Manual Tester",
+    "terminalAgentLabel": "GherkinMate Agent",
+    "terminalThinking": "⟳ Converting plain language to Gherkin & mapping to framework...",
+    "scene1User": "I need a mobile test — new customer logs in with a valid ID and one-time code",
+    "scene1Gherkin": "Feature: Mobile login\n  Scenario: New customer OTP login\n    Given the app is on the login screen\n    When the user enters a valid ID and OTP\n    Then the home screen is displayed",
+    "scene1Done": "✓ Scenario synced to automation infrastructure — no code required",
+    "scene2User": "Check that transferring money between my accounts fails when balance is insufficient",
+    "scene2Gherkin": "Feature: Account transfer\n  Scenario: Reject transfer with insufficient funds\n    Given the user has two accounts\n    And the source account balance is lower than the transfer amount\n    When the user submits the transfer\n    Then an insufficient funds error is shown",
+    "scene2Done": "✓ Gherkin scenario ready for the automation team",
+    "scene3User": "Verify API returns 401 when the auth token is expired",
+    "scene3Gherkin": "Feature: API authentication\n  Scenario: Expired token rejected\n    Given a request with an expired bearer token\n    When the API endpoint is called\n    Then the response status should be 401",
+    "scene3Done": "✓ Server-side test script linked to existing API framework",
+    "initiatives": {
+      "factory": {
+        "title": "AI QA Factory",
+        "description": "Building an organizational AI QA Factory — a unified methodology, workflow, and tooling stack that enables AI-powered test creation and automation at scale."
+      },
+      "agents": {
+        "title": "AI Agents & Skills",
+        "description": "Designing AI Agents with structured Skills, triggers, and output formats — enabling consistent, repeatable AI workflows across the QA organization."
+      },
+      "workflow": {
+        "title": "Unified Workflow",
+        "description": "Creating a standardized AI workflow for the entire organization — from Prompt Engineering best practices to LLM integration patterns and quality gates."
+      },
+      "tools": {
+        "title": "AI-Powered Tools",
+        "description": "Building internal tools like GherkinMate with Cursor — from backend to frontend — turning manual testers into active participants in the automation process."
+      }
+    }
+  },
+  "pipeline": {
+    "title": "QA Automation Pipeline",
+    "subtitle": "From manual tester to AI-powered insights — the full story",
+    "badgeAi": "AI",
+    "zoneAgents": "AI Agents",
+    "zoneExecution": "CI/CD & Execution",
+    "zoneIntelligence": "Intelligence",
+    "manual": "Manual Tester",
+    "manualDesc": "Natural-language scenarios",
+    "jiraAgent": "Agent → Jira",
+    "jiraAgentDesc": "Manual scripts into Jira",
+    "cucumberAgent": "Agent → Gherkin",
+    "cucumberAgentDesc": "Jira to Cucumber features",
+    "deploy": "Deploy to Code",
+    "deployDesc": "Feature files in repo",
+    "ado": "Azure DevOps",
+    "adoDesc": "CI/CD pipeline",
+    "mobileApi": "Mobile & API",
+    "mobileApiDesc": "Test execution",
+    "reportPortal": "ReportPortal",
+    "reportPortalDesc": "Dashboards & reports",
+    "aiLogs": "AI Log Analysis",
+    "aiLogsDesc": "Smart failure triage"
   },
   "experience": {
     "title": "Professional Experience",
     "current": "Current",
     "leumi": {
-      "title": "Automation & Infrastructure Developer & Tech Lead",
+      "title": "Technical Manager",
       "company": "Bank Leumi",
-      "period": "2023 – Present",
-      "description1": "Leading automation infrastructure development for critical banking systems and end-to-end management of the testing domain - manual and automated. In this role I drive organizational transformation in QA, with tight alignment between testing, development, and infrastructure.",
-      "description2": "I established and lead automation infrastructure based on Java, Appium, Selenium, JUnit, and Cucumber, applying Design-First principles, clean OOP, and scalable, maintainable architecture. I led the integration of manual testers into automation through Cucumber and Gherkin, enabling teams without a programming background to contribute to automated test scenarios.",
-      "description3": "I worked in close collaboration with development teams, led quality improvement processes, delivered lectures and professional training, and implemented advanced standards for test infrastructure development. The work is carried out on high business-impact systems, with emphasis on reliability, stability, long-term maintainability, and scale.",
+      "period": "Dec 2023 – Present",
+      "description1": "Lead automation infrastructure at Bank Leumi — architecture design, standards definition, internal frameworks, and tooling that enable teams to build and maintain automation at scale.",
+      "description2": "Client-side: Develop and maintain automated tests in Java for mobile Android and iPhone applications, utilizing both virtual (Perfecto Labs) and real devices — covering regression, sanity, E2E, and performance testing.",
+      "description3": "Server-side: Develop automated API tests to validate the server side. Develop and maintain the project infrastructure. Create, maintain, and trigger pipelines in Azure DevOps, and generate daily reports using Xray & ExtentReport.",
+      "description4": "Collaborate closely with cross-functional teams to integrate automation into the software development lifecycle. Drive AI adoption in QA — AI test case generation, Agents, Skills, Claude Code, and an organizational AI QA Factory. Working with Jira, TFS, Git, Bitbucket, DB2, Azure DevOps, Jenkins, and UiPath.",
       "technologiesLabel": "Technologies & environments:",
-      "technologies": "Java · Appium · Selenium · JUnit · Cucumber · Maven · Jenkins · Perfecto · Mobile (Android & iOS) · REST APIs · Test Infrastructure · OOP · Design Patterns"
+      "technologies": "Java · TypeScript · Appium · WebdriverIO · Cucumber · JUnit 5 · Maven · Rest Assured · Perfecto · Android · iOS · REST APIs · Azure DevOps · Xray · ExtentReport · ReportPortal · Jenkins · Jira · TFS · Git · Bitbucket · DB2 · MongoDB · UiPath · Claude Code · Cursor · AI Agents"
     },
     "intelLead": {
-      "title": "Validation & Automation Team Lead",
+      "title": "Validation & Automation Development Team Leader",
       "company": "Intel Corporation",
-      "period": "2022 – 2023",
-      "description1": "Led validation and automation team on critical projects for validating Intel network interface cards (E810 & NICs) in Post-PRQ phases, with full responsibility for quality, meeting targets, and work processes.",
-      "description2": "Managed and coordinated tasks in an Agile environment according to SAFe methodology, including work allocation, prioritization, and execution tracking. Led recruitment, interviews, and onboarding of new team members, and built a professional, autonomous team.",
-      "description3": "Combined technical leadership with people management, working closely with development and architecture teams, and ensuring stable, reliable, scalable validation processes in complex environments.",
+      "companySub": "via Ness Technologies",
+      "period": "Jan 2022 – Dec 2023",
+      "description1": "Link Management Team leader: Coordinated Agile task execution and task division according to SAFe methodology.",
+      "description2": "Led recruitment, interviews, and training for new team members.",
+      "description3": "Managed validation and automation for Intel network interface cards (E810 & NICs) in Post-PRQ phases, working closely with development and architecture teams.",
       "technologiesLabel": "Key methodologies & technologies:",
-      "technologies": "Agile · SAFe · Team Leadership · Validation & Automation · Networking · E810 · NICs · Post-PRQ"
+      "technologies": "Agile · SAFe · Team Leadership · Validation & Automation · Python · Bash · Networking · E810 · NICs · Post-PRQ · Azure DevOps"
     },
     "intelDev": {
       "title": "Validation & Automation Developer",
       "company": "Intel Corporation",
-      "period": "2021 – 2022",
-      "description1": "Testing and validation of network interface cards (E810 & NICs) in Post-PRQ phases, working closely with architecture documentation and Design Change Requests (DCR). Led end-to-end Test Plan authoring and execution, with emphasis on coverage, stability, and reliability.",
-      "description2": "Developed and maintained regression tests in Python and Bash, integrated with Azure DevOps Pipelines, including full automation of test processes. Designed and built E2E test systems on Linux and Windows, including API testing in Python.",
-      "description3": "Worked with advanced network validation tools such as IXIA (IxNetwork / IxExplorer) for traffic simulation, performance analysis, and reliable validation in complex environments.",
+      "companySub": "via Ness Technologies",
+      "period": "Sep 2021 – Jan 2022",
+      "description1": "Tested and validated Intel network interface cards (E810) & NICs during the post-PRQ phase. Executed test plans based on Design Change Requests and System Architect documentation.",
+      "description2": "Developed and maintained regression tests in Python & Bash scripts integrated with Azure DevOps pipelines. Designed complex end-to-end test systems on Linux and Windows, including API testing with Python.",
+      "description3": "Worked with IXIA (IxNetwork/IxExplorer) to ensure a reliable validation process.",
       "technologiesLabel": "Technologies & environments:",
       "technologies": "Python · Bash · Azure DevOps · Linux · Windows · API Testing · IXIA (IxNetwork, IxExplorer) · Networking · Test Plans · E2E Validation"
+    },
+    "taldor": {
+      "title": "Technical Support Team Lead (Cloud)",
+      "company": "Taldor",
+      "period": "Jan 2019 – Jan 2022",
+      "description1": "Support group team leader: Managed cloud computing (PaaS / IaaS), policy management with AirWatch / AD / McAfee, and user permissions management with Active Directory.",
+      "description2": "Managed support for end-users with CyberArk and bank internal software. Coordinated task management with Azure and Jira.",
+      "description3": "Trained new employees and developed interactive guides (FAQ files) for independent troubleshooting.",
+      "technologiesLabel": "Technologies & environments:",
+      "technologies": "Azure · Active Directory · AirWatch · CyberArk · Jira · Cloud Computing · PaaS · IaaS · Policy Management"
+    },
+    "brinks": {
+      "title": "System Implementor / Field Technician",
+      "company": "Brinks Israel",
+      "period": "Jan 2016 – Jan 2019",
+      "description1": "Solved hardware and software issues in ATM machines across the field in Tel Aviv, Israel.",
+      "description2": "Performed system assimilations and implementations at bank offices for employees and senior management.",
+      "description3": "",
+      "technologiesLabel": "Focus areas:",
+      "technologies": "Hardware Troubleshooting · Software Support · ATM Systems · Field Operations · System Implementation"
+    }
+  },
+  "education": {
+    "title": "Education",
+    "elevation": {
+      "degree": "Automation Engineer Technology",
+      "school": "Elevation",
+      "period": "2021 · Tel Aviv",
+      "description": "Three-month full-time BootCamp (480 hours): Automation on Python & Java. Test automation on Web (Selenium), API, Mobile (Appium), Desktop (WinAppDriver), and Electron. CI/CD with Jenkins. Hackathon: Built a smart multi-platform automation infrastructure using DDT, BDD, KDT, DB Integration, and Page Objects."
+    },
+    "itsafe": {
+      "degree": "Cyber Security / PT / Web & Mobile",
+      "school": "ITSafe Cyber College",
+      "period": "2020",
+      "description": "CCNA, Python, and Linux — foundational training in network security and penetration testing."
+    },
+    "ort": {
+      "degree": "Practical Engineer, Computer Software Engineering",
+      "school": "ORT Colleges",
+      "period": "2015 – 2017",
+      "description": "Two-year practical engineering program in computer software engineering."
     }
   },
   "skills": {
     "title": "Skills & Technologies",
-    "description": "From mobile automation to backend APIs, from DevOps pipelines to emerging AI tools - building comprehensive automation infrastructures.",
+    "description": "From AI-driven QA workflows to mobile automation, API testing, and CI/CD pipelines — building comprehensive, scalable automation infrastructures.",
     "toolsStrip": "Tools & platforms I work with",
+    "ai": "AI & LLM",
     "languages": "Programming Languages",
     "mobile": "Mobile Automation",
-    "web": "Web Automation",
-    "bdd": "BDD & Collaboration",
-    "backend": "Backend & API Testing",
-    "devops": "DevOps & Infrastructure",
-    "emerging": "Emerging Interests"
+    "automation": "Test Automation",
+    "devops": "DevOps & CI/CD",
+    "management": "Management & Reporting",
+    "emerging": "Architecture & Design"
   },
   "projects": {
     "title": "Featured Projects",
+    "aiQaFactory": {
+      "title": "AI QA Factory",
+      "description": "An organizational initiative to embed AI across the entire QA domain. Includes a unified methodology for AI-powered test case generation, standardized Prompt Engineering, AI Agents with Skills, workflow design, and LLM integration — built to serve dozens of testers, not just one developer.",
+      "tech": "Claude Code, Cursor, AI Agents, Skills, Prompt Engineering, Workflow Design, LLM Integration",
+      "year": "2025",
+      "badge": "AI"
+    },
     "gherkinMate": {
       "title": "GherkinMate",
-      "description": "An innovative Web system designed to make the world of automation accessible to manual testers and reduce the technological gap in the team. The system allows writing Cucumber scenarios without requiring a programming background, with a direct interface to existing automation infrastructures. It features accessible UX including a \"friendly guide\", based on the view that automation is an empowering tool for collaboration, not a technological barrier. The project led to shorter development times for test scripts and greater involvement of all team members in the QA process.",
-      "tech": "Web Development, Cucumber, BDD Framework",
+      "description": "An AI-powered Web system built with Cursor — from backend to frontend — designed to make automation accessible to manual testers. Allows writing Cucumber scenarios without a programming background, with a direct interface to existing automation infrastructures. Turned manual testers into active participants in the automation process, shortening test script development times across the team.",
+      "tech": "Cursor, TypeScript, Cucumber, BDD, AI-Assisted Development",
       "year": "2025",
       "link": "View my article about GherkinMate"
     },
@@ -108,13 +221,94 @@
     },
     "loading": "Loading projects..."
   },
+  "metrics": {
+    "years": "Years in Automation",
+    "organizations": "Organizations",
+    "frameworks": "Multi-Platform Frameworks",
+    "aiFactory": "AI QA Factory",
+    "aiFactoryLabel": "Organizational AI initiative"
+  },
+  "recruiterBar": {
+    "cv": "CV",
+    "whatsapp": "WhatsApp",
+    "linkedin": "LinkedIn"
+  },
+  "commandPalette": {
+    "title": "Command Palette",
+    "open": "Open command palette",
+    "shortcut": "Commands",
+    "placeholder": "Search commands...",
+    "noResults": "No commands found",
+    "action": "Action",
+    "downloadCv": "Download Resume",
+    "whatsapp": "Contact via WhatsApp",
+    "switchLang": "Switch Language (EN / HE)"
+  },
+  "dayInLife": {
+    "label": "A Day in the Life",
+    "title": "How I Work",
+    "prev": "Previous",
+    "next": "Next",
+    "stepOf": "{{current}} / {{total}}",
+    "morning": {
+      "time": "Morning",
+      "title": "Mobile Test Execution",
+      "description": "Review Appium suites, analyze failures, and ensure mobile coverage across Android and iOS."
+    },
+    "noon": {
+      "time": "Midday",
+      "title": "CI/CD Pipeline",
+      "description": "Azure DevOps pipelines — triggers, parallel runs, retries, and keeping the automation factory green."
+    },
+    "afternoon": {
+      "time": "Afternoon",
+      "title": "AI Agent & Gherkin",
+      "description": "GherkinMate workflows — turning manual scenarios into Cucumber features with AI agents and Skills."
+    }
+  },
+  "playground": {
+    "title": "Try GherkinMate — Demo",
+    "demoBadge": "Demo simulation",
+    "inputLabel": "Your scenario",
+    "placeholder": "e.g. User transfers 100 ILS to a beneficiary...",
+    "generate": "Generate Gherkin",
+    "outputLabel": "Gherkin output",
+    "outputEmpty": "Generated Cucumber feature will appear here..."
+  },
+  "beforeAfter": {
+    "title": "Manual QA → AI-Assisted Workflow",
+    "beforeLabel": "Before",
+    "afterLabel": "After · AI QA Factory",
+    "before1": "Manual test scripts in Excel & docs",
+    "before2": "Copy-paste into Jira by hand",
+    "before3": "Manual Cucumber writing by devs",
+    "before4": "Hours spent triaging failure logs",
+    "after1": "Agent creates Jira scripts from natural language",
+    "after2": "Agent converts Jira → Cucumber features",
+    "after3": "Automated deploy to repo + CI/CD",
+    "after4": "AI log analysis & smart failure triage"
+  },
+  "constellation": {
+    "subtitle": "AI at the center — orbiting the stack I work with daily"
+  },
+  "terminal": {
+    "label": "terminal",
+    "hint": "Type \"help\" for available commands",
+    "inputLabel": "Terminal command input",
+    "help": "Available commands:\n  help    — show this message\n  cv      — download resume\n  contact — scroll to contact\n  about   — scroll to about\n  clear   — clear terminal",
+    "cv": "Opening resume download...",
+    "contact": "Scrolling to contact section...",
+    "about": "Scrolling to about section...",
+    "unknown": "Command not found: {{cmd}}. Type \"help\" for options."
+  },
   "contact": {
     "title": "Get In Touch",
-    "subtitle": "I'm always open to discussing new opportunities, innovative projects, or just connecting with fellow professionals.",
+    "subtitle": "Open to discussing automation infrastructure, AI in QA, technical leadership, or innovative projects.",
     "message": "Let's connect and explore how we can work together!",
     "linkedin": "LinkedIn",
     "github": "GitHub",
     "email": "Email",
+    "whatsapp": "WhatsApp",
     "downloadResume": "Download Resume"
   },
   "footer": {
